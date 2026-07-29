@@ -1,1 +1,23 @@
-Hello everyone I have created a simple room or flat rent calculator which consists of room rent, food ordered, electricity, and charge per unit and also output. First we'll receive an input such as total rent, total food, electricity spent, charge per unit and the number of persons in that room/flat from user then the total electricity bill is given by electricity spent * charge per unit also then the output is given by the addition of rent, food, total bill which is divided by the number of persons and then the output is printed and it displays the total amount you have to pay by a single user.
+# Rent Calculator
+
+A simple Python CLI tool to split rent, food, and electricity costs among roommates.
+
+## How it works
+
+The calculator takes the following inputs:
+
+- **Rent** — total rent of the room/flat
+- **Food** — total amount spent on food ordered
+- **Electricity spent** — total electricity units consumed
+- **Charge per unit** — cost per electricity unit
+- **Number of persons** — people sharing the room/flat
+
+It computes the total electricity bill as `electricity spent × charge per unit`, then divides the sum of rent, food, and electricity bill equally among all persons.
+
+## Usage
+
+```bash
+python Rentcalculator.py
+```
+
+Enter the requested values when prompted. The program will output the amount each person has to pay.
