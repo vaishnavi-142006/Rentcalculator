@@ -1,21 +1,18 @@
-#Inputs we have to take from user
-#Total rent
-#total food ordered for snacking
-#Electricity units spent
-#Charge per unit
-#Total persons living in that room/flat
+try:
+    rent = int(input("Enter the rent of the room/flat: "))
+    food = int(input("Enter the total amount of food ordered: "))
+    electricity_units_spent = int(input("Enter the total electricity units spent: "))
+    charge_per_unit = int(input("Enter the charge per unit: "))
+    persons = int(input("Enter the number of persons living in that room/flat: "))
+except ValueError:
+    print("Invalid input. Please enter numeric values.")
+    exit(1)
 
-#Output
-#Total amount you have to pay
+if persons <= 0:
+    print("Number of persons must be at least 1.")
+    exit(1)
 
-Rent=int(input("Enter the rent of the room/flat:"))
-Food=int(input("Enter the total amount of food ordered:"))
-Electricity_units_spend=int(input("Enter the total of electricity spend:"))
-Charge_per_unit=int(input("Enter the charge per unit:"))
-persons=int(input("Enter the number of persons living in that room/flat:"))
+total_bill = electricity_units_spent * charge_per_unit
+amount_per_person = round((rent + food + total_bill) / persons, 2)
 
-Total_bill=Electricity_units_spend*Charge_per_unit
-
-Output=(Rent+Food+Total_bill) // persons
-
-print("Total amount you have to pay is:",Output)
+print(f"Total amount each person has to pay: {amount_per_person}")
